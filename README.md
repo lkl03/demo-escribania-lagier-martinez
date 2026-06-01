@@ -1,2 +1,7 @@
-# demo-escribania-lagier-martinez
-Demo web para Escribania Lagier Martinez — diseñada por eterlab.
+# Escribania Lagier Martinez
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
